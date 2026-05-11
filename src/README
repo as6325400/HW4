@@ -1,0 +1,23 @@
+# Build
+在 `src/` 內執行：
+```
+make
+```
+會產生 `../bin/hw4`。
+
+清除產物：
+```
+make clean
+```
+
+# Run
+基本用法：
+```
+./hw4 <input> <output>
+```
+
+範例（在 `src/`）：
+```
+./../bin/hw4 ../testcase/public1.txt ../output/public1.out.txt
+```
+
